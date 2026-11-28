@@ -30,7 +30,7 @@ Se entrenaron dos modelos de **clasificación de imágenes** (YOLO11s-cls y YOLO
 ## Estructura del repositorio
 
 ```
-├── Avance3y4_YOLO_aves_S.ipynb   # notebook del modelo S: entrenamiento (secciones 1-10) e inferencia (sección 11)
+├── Avance3y4_YOLO_aves_S.ipynb   # notebook del modelo S: entrenamiento (secciones 1-9) e inferencia (sección 10)
 ├── Avance3y4_YOLO_aves_M.ipynb   # notebook del modelo M
 ├── modelo/yolo11s/best.pt        # pesos del modelo YOLO11s-cls
 ├── modelo/yolo11m/best.pt        # pesos del modelo YOLO11m-cls
@@ -59,11 +59,11 @@ El entrenamiento usa además `roboflow`, `scikit-learn` y `matplotlib`.
 
 ## Cómo ejecutar la inferencia
 
-El notebook se ejecutó en **Google Colab**. La sección 11 es independiente: no necesita el dataset ni volver a entrenar.
+El notebook se ejecutó en **Google Colab**. La sección 10 es independiente: no necesita el dataset ni volver a entrenar.
 
 1. Abrir `Avance3y4_YOLO_aves_S.ipynb` (o `_M`) en Colab.
-2. Ir directo a la **sección 11**.
-3. En la celda 11.1, indicar la ruta de `best.pt` (variable `PESOS`) y subir un zip con la carpeta `pruebas/`.
+2. Ir directo a la **sección 10**.
+3. En la celda 10.1, indicar la ruta de `best.pt` (variable `PESOS`) y subir un zip con la carpeta `pruebas/`.
 4. Ejecutar las celdas siguientes en orden.
 
 ## Resultados con imágenes nuevas
