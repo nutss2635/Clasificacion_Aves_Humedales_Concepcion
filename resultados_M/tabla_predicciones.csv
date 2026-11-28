@@ -1,0 +1,23 @@
+archivo,caso,real,prediccion,confianza,2a opcion,acierto
+cuervo_bandada_vuelo.jpg,Bandada en vuelo,cuervo_pantano,cuervo_pantano,1.0,runrun (0.00),True
+cuervo_blanco_negro.jpg,Foto en blanco y negro,cuervo_pantano,cuervo_pantano,0.995,runrun (0.00),True
+cuervo_con_patos_tagua.jpg,Junto a otras especies,cuervo_pantano,cuervo_pantano,0.991,runrun (0.00),True
+huairavillo_camuflado_chile.jpg,Camuflado en junco (Chile),huairavillo,huairavillo,1.0,runrun (0.00),True
+huairavillo_camuflado_pescando.jpg,Camuflado pescando,huairavillo,trabajador,0.653,huairavillo (0.33),False
+huairavillo_control.jpg,Control (foto normal),huairavillo,huairavillo,0.999,cuervo_pantano (0.00),True
+runrun_hembra.jpg,Hembra (plumaje cafe),runrun,runrun,1.0,trabajador (0.00),True
+runrun_pareja.jpg,Pareja macho y hembra,runrun,runrun,1.0,trabajador (0.00),True
+trabajador_control.jpg,Control (foto normal),trabajador,runrun,0.818,trabajador (0.12),False
+runrun_macho_laguna.jpg,Macho posado (Argentina),runrun,runrun,1.0,cuervo_pantano (0.00),True
+runrun_hembra_laguna.jpg,Hembra posada (Argentina),runrun,runrun,1.0,huairavillo (0.00),True
+runrun_ojos.jpg,Primer plano,runrun,runrun,1.0,cuervo_pantano (0.00),True
+runrun_lagoa.jpg,Macho (Brasil),runrun,runrun,1.0,trabajador (0.00),True
+runrun_hembra_sherony.jpg,Hembra,runrun,runrun,0.981,trabajador (0.02),True
+trabajador_peru.jpg,Pequeno y escondido en el junco (Peru),trabajador,huairavillo,0.929,trabajador (0.06),False
+trabajador_peru_2.jpg,Muy pequeno entre juncos (Peru),trabajador,runrun,0.861,trabajador (0.12),False
+trabajador_uruguay.jpg,Posado en junco (Uruguay),trabajador,trabajador,0.992,runrun (0.01),True
+trabajador_sherony.jpg,Posado,trabajador,trabajador,0.994,runrun (0.01),True
+huairavillo_esperando.jpg,Esperando para cazar,huairavillo,huairavillo,0.991,trabajador (0.01),True
+huairavillo_brasil.jpg,Posado (Brasil),huairavillo,huairavillo,0.997,runrun (0.00),True
+huairavillo_uruguay_2.jpg,Posado (Uruguay),huairavillo,huairavillo,0.994,trabajador (0.00),True
+huairavillo_socoi.png,Foto pequena / baja resolucion,huairavillo,runrun,0.824,huairavillo (0.10),False
