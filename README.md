@@ -66,9 +66,11 @@ El notebook se ejecutó en **Google Colab**. La sección 11 es independiente: no
 3. En la celda 11.1, indicar la ruta de `best.pt` (variable `PESOS`) y subir un zip con la carpeta `pruebas/`.
 4. Ejecutar las celdas siguientes en orden.
 
-## Resultados con imágenes nuevas (modelo YOLO11s-cls)
+## Resultados con imágenes nuevas
 
 Las imágenes de prueba se obtuvieron de **Wikimedia Commons**, una fuente distinta a la del dataset (iNaturalist), y se eligieron casos difíciles: aves en vuelo, camufladas, pequeñas entre juncos, en blanco y negro, junto a otras especies, hembras y una foto de baja resolución.
+
+### Modelo YOLO11s-cls
 
 **Aciertos: 21 de 22 imágenes (95%).** El detalle de cada imagen está en `resultados/tabla_predicciones.csv`.
 
@@ -78,7 +80,21 @@ Las imágenes de prueba se obtuvieron de **Wikimedia Commons**, una fuente disti
 
 *Cuadros del video con la predicción dibujada, uno cada 5 segundos. Cuando el ave está lejos (segundo cuadro), la confianza baja a 0,62 y la barra de runrún sube a 0,38; cuando el ave está cerca, la confianza llega a 0,99-1,00.*
 
-### Principales observaciones
+### Comparación con el modelo YOLO11m-cls
+
+Ambos modelos se probaron con las mismas 22 imágenes y el mismo video. Los resultados del modelo M están en `resultados_M/`.
+
+| | YOLO11s-cls | YOLO11m-cls |
+|---|---|---|
+| Aciertos en imágenes nuevas | 21 de 22 (95 %) | 17 de 22 (77 %) |
+| Confianza promedio en aciertos | 0,97 | 1,00 |
+| Confianza promedio en errores | 0,99 | 0,82 |
+| Video: cuadros predichos como cuervo de pantano | 99,1 % | 97,6 % |
+| Video: confianza promedio | 0,965 | 0,893 |
+
+El modelo M falló en 5 imágenes: 3 de los 5 trabajadores (dos predichos como runrún y uno como huairavillo) y 2 huairavillos (el camuflado pescando, predicho como trabajador, y la foto de baja resolución, predicha como runrún). La foto del trabajador muy pequeño entre juncos fue un error para ambos modelos. Aunque M es un modelo más grande, tuvo peores resultados con imágenes nuevas, igual que en el set de prueba del Avance 3 (0,938 frente a 0,962 de S). Una posible explicación es que, con un dataset pequeño, un modelo más grande se ajusta más a las imágenes de entrenamiento y generaliza peor. En cambio, los errores de M tuvieron una confianza más baja (0,82) que el error de S (0,99).
+
+### Principales observaciones (modelo YOLO11s-cls)
 
 - El modelo reconoce al cuervo de pantano incluso en blanco y negro y en vuelo, por lo que no depende solo del color, sino también de la forma del ave.
 - El único error fue un trabajador muy pequeño entre juncos, que el modelo predijo como runrún con 0,99 de confianza: una confianza alta no garantiza una predicción correcta.
