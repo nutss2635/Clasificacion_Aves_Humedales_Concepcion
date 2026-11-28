@@ -92,17 +92,11 @@ Ambos modelos se probaron con las mismas 22 imágenes y el mismo video. Los resu
 | Video: cuadros predichos como cuervo de pantano | 99,1 % | 97,6 % |
 | Video: confianza promedio | 0,965 | 0,893 |
 
+<p align="center"><img src="resultados_M/comparacion_S_vs_M.jpg" width="640" alt="Comparación entre YOLO11s-cls y YOLO11m-cls"></p>
+
+*Tres imágenes en que el modelo S acierta (borde verde) y el modelo M se equivoca (borde rojo): un trabajador posado, un huairavillo camuflado y un trabajador pequeño entre juncos.*
+
 El modelo M falló en 5 imágenes: 3 de los 5 trabajadores (dos predichos como runrún y uno como huairavillo) y 2 huairavillos (el camuflado pescando, predicho como trabajador, y la foto de baja resolución, predicha como runrún). La foto del trabajador muy pequeño entre juncos fue un error para ambos modelos. Aunque M es un modelo más grande, tuvo peores resultados con imágenes nuevas, igual que en el set de prueba del Avance 3 (0,938 frente a 0,962 de S). Una posible explicación es que, con un dataset pequeño, un modelo más grande se ajusta más a las imágenes de entrenamiento y generaliza peor. En cambio, los errores de M tuvieron una confianza más baja (0,82) que el error de S (0,99).
-
-### Principales observaciones (modelo YOLO11s-cls)
-
-- El modelo reconoce al cuervo de pantano incluso en blanco y negro y en vuelo, por lo que no depende solo del color, sino también de la forma del ave.
-- El único error fue un trabajador muy pequeño entre juncos, que el modelo predijo como runrún con 0,99 de confianza: una confianza alta no garantiza una predicción correcta.
-- Los casos con menor confianza son aves pequeñas, tapadas por juncos o con baja resolución.
-- En el video, cuando el ave está lejos, la confianza baja hasta cerca de 0,5.
-- Por ser un modelo de clasificación, entrega una sola especie para toda la imagen, no indica dónde está el ave y siempre elige una de las cuatro especies.
-
-El análisis completo está en la sección 11.6 del notebook.
 
 ## Créditos de las imágenes
 
