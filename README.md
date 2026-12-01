@@ -37,25 +37,23 @@ Se entrenaron dos modelos de **clasificación de imágenes** (YOLO11s-cls y YOLO
 ├── pruebas/                      # imágenes y video nuevos + creditos_pruebas.csv
 ├── resultados/                   # resultados del modelo S: imágenes y video con la predicción dibujada + tabla
 ├── resultados_M/                 # resultados del modelo M
-├── creditos_dataset/             # autores y licencias de las imágenes del dataset
-└── requirements.txt
+└── creditos_dataset/             # autores y licencias de las imágenes del dataset
 ```
 
 ## Librerías necesarias
 
-- Python 3.10 o superior
-- [Ultralytics](https://docs.ultralytics.com/) (YOLO11) ≥ 8.3, que instala PyTorch
-- OpenCV (`opencv-python`)
-- NumPy
-- pandas
+El código se ejecutó en **Google Colab** con GPU Tesla T4. Estas son las versiones usadas:
 
-Instalación local:
-
-```bash
-pip install -r requirements.txt
-```
-
-El entrenamiento usa además `roboflow`, `scikit-learn` y `matplotlib`.
+| Librería | Versión |
+|---|---|
+| Python | 3.13.16 |
+| [Ultralytics](https://docs.ultralytics.com/) (YOLO11) | 8.4.215 (S) y 8.4.220 (M) |
+| PyTorch | 2.14.1 |
+| OpenCV | 4.14.0 |
+| NumPy | 2.4.6 |
+| pandas | 2.2.3 |
+| scikit-learn | 1.6.1 |
+| Matplotlib | 3.10.0 |
 
 ## Cómo ejecutar la inferencia
 
