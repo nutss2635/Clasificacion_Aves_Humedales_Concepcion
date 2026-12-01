@@ -55,15 +55,6 @@ El código se ejecutó en **Google Colab** con GPU Tesla T4. Estas son las versi
 | scikit-learn | 1.6.1 |
 | Matplotlib | 3.10.0 |
 
-## Cómo ejecutar la inferencia
-
-El notebook se ejecutó en **Google Colab**. La sección 10 es independiente: no necesita el dataset ni volver a entrenar.
-
-1. Abrir `Avance3y4_YOLO_aves_S.ipynb` (o `_M`) en Colab.
-2. Ir directo a la **sección 10**.
-3. En la celda 10.1, indicar la ruta de `best.pt` (variable `PESOS`) y subir un zip con la carpeta `pruebas/`.
-4. Ejecutar las celdas siguientes en orden.
-
 ## Resultados con imágenes nuevas
 
 Las imágenes de prueba se obtuvieron de **Wikimedia Commons**, una fuente distinta a la del dataset (iNaturalist), y se eligieron casos difíciles: aves en vuelo, camufladas, pequeñas entre juncos, en blanco y negro, junto a otras especies, hembras y una foto de baja resolución.
